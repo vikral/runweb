@@ -1,0 +1,39 @@
+# Ignore everything by default.
+/*
+
+# Keep this ignore file.
+!/.gitignore
+
+# Publish only the Runweb theme.
+!/wp-content/
+wp-content/*
+!/wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/runweb-theme/
+!wp-content/themes/runweb-theme/**
+
+# Always keep local WordPress data out of Git.
+wp-config.php
+.env
+.env.*
+wp-content/plugins/
+wp-content/mu-plugins/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/ai1wm-backups/
+wp-content/cache/
+wp-content/litespeed/
+wp-content/themes/*.zip
+
+# Logs, OS, editor, and dependency files.
+*.log
+debug.log
+error_log
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+node_modules/
+vendor/
